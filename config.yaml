@@ -1,0 +1,45 @@
+# ============================================================
+# LBO Screener — Default Assumptions Configuration
+# ============================================================
+# Edit these values to change the model's default assumptions.
+# All values can also be overridden via CLI arguments.
+# ============================================================
+
+# --- Capital Structure ---
+debt_equity_split:
+  debt_pct: 0.60        # 60% of acquisition funded with debt
+  equity_pct: 0.40      # 40% funded with sponsor equity
+
+# --- Debt Tranches ---
+debt_tranches:
+  senior:
+    share_of_debt: 0.70           # 70% of total debt is senior
+    interest_rate: 0.06           # 6.0% annual interest rate
+    mandatory_amortization: 0.05  # 5% of original senior debt repaid per year
+  subordinated:
+    share_of_debt: 0.30           # 30% of total debt is subordinated
+    interest_rate: 0.10           # 10.0% annual interest rate
+    mandatory_amortization: 0.00  # No mandatory amortization (bullet repayment)
+
+# --- Deal Parameters ---
+holding_period_years: 5
+cash_sweep_pct: 0.50             # 50% of excess FCF used to repay debt
+transaction_fees_pct: 0.02       # 2% of EV as transaction/advisory fees
+
+# --- Tax Rates by Market ---
+tax_rate:
+  india: 0.25
+  us: 0.21
+
+# --- Growth Assumptions ---
+ebitda_growth_rate: null          # null = auto-calculate from historical CAGR
+revenue_growth_rate: null         # null = auto-calculate from historical CAGR
+capex_pct_of_revenue: null       # null = use latest year's ratio
+nwc_pct_of_revenue: null         # null = use latest year's ratio
+da_pct_of_revenue: null          # null = use latest year's ratio
+
+# --- Sensitivity Analysis Ranges ---
+sensitivity:
+  entry_multiples: [6, 7, 8, 9, 10, 11, 12]
+  exit_multiples: [6, 7, 8, 9, 10, 11, 12]
+  leverage_ratios: [0.40, 0.50, 0.60, 0.70, 0.80]
