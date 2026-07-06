@@ -2,7 +2,6 @@
 
 > **A Python-based Leveraged Buyout analysis tool that automates financial data retrieval, LBO modeling, sensitivity analysis, and report generation for Indian (NSE/BSE) and US equities.**
 
-Built as a finance & analytics project at **IIT Kanpur**.
 
 ---
 
