@@ -31,10 +31,7 @@ This tool simulates a **Private Equity acquisition** of a publicly traded compan
 ### Setup
 
 ```bash
-# Clone or download this project
-cd lbo-screener
 
-# Install dependencies
 pip install -r requirements.txt
 ```
 
@@ -76,7 +73,7 @@ python main.py --ticker AAPL --excel --sensitivity
 # From a file (one ticker per line)
 python main.py --batch tickers.txt --sort-by irr
 
-# Comma-separated list
+# CSV File
 python main.py --batch "AAPL,MSFT,GOOGL,AMZN,META" --sort-by irr --excel
 
 # Indian stocks batch
@@ -86,7 +83,7 @@ python main.py --batch "RELIANCE.NS,TCS.NS,INFY.NS,HDFCBANK.NS" --excel
 ### Web Dashboard
 
 ```bash
-# Run the Streamlit web app locally
+
 streamlit run app.py
 ```
 
